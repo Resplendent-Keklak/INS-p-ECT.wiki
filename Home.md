@@ -1,0 +1,1 @@
+What do you mean _a wiki_ for INSpECT? We have one [right here](https://inspect.miraheze.org/wiki/Main_Page)!
